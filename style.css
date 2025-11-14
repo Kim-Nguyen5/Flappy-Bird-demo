@@ -1,0 +1,28 @@
+﻿body {
+    margin: 0;
+    background: #70c5ce;
+    overflow: hidden;
+    text-align: center;
+}
+
+canvas {
+    display: block;
+    margin: auto;
+    
+}
+#startBtn {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 0;
+    padding: 10px 20px;
+    font-size: 18px;
+    background: orange;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline;
+    z-index: 10;
+}
+
